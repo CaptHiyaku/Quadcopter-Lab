@@ -1,7 +1,4 @@
-<<<<<<< HEAD
 // @ts-nocheck
-=======
->>>>>>> 9c29eae2a8857ba1fae7f3e139f7ccee66b1f56f
 import React from "react";
 import ReactDOM from "react-dom/client";
 import App from "./App";
@@ -12,8 +9,4 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
     <App />
   </React.StrictMode>,
 );
-<<<<<<< HEAD
 
-
-=======
->>>>>>> 9c29eae2a8857ba1fae7f3e139f7ccee66b1f56f
